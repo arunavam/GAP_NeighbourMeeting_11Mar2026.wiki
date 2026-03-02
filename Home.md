@@ -1,4 +1,5 @@
-# Welcome to the Neighbourhood Meeting on 11 Mar 2026 at SINP, Kolkata
+# Welcome to the Neighbourhood Meeting on 11 Mar 2026 at SINP, Kolkata! 
+
 ### A single-day neighbourhood meeting in Astrophysics, Cosmology, Particle Physics, Astroparticle Physics and Gravitational Waves on 11 March 2026 at SINP, Kolkata. 
 
 ![Flyer](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/blob/main/Flyer_NeighbourhoodMeeting_11March2026.png)
