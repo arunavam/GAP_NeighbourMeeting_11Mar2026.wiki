@@ -47,7 +47,7 @@ Together, these results highlight the importance of combining time-domain and sp
 
 
 ### Title: Scalaron dark matter dynamics: effects of Higgs non-minimal coupling to gravity 
-### Speaker: Condensate dark matter dynamics in neutron star 
+### Speaker: Koushik Dutta 
 #### Abstract: 
 In (R^2)-gravity, a scalar degree of freedom—the scalaron—emerges and couples to Standard Model (SM) fields via Planck-suppressed interactions, making it a viable dark matter (DM) candidate consistent with the absence of non-gravitational detection signals. Its realization as cold DM relies on an induced trilinear interaction with the SM Higgs, arising from the Higgs quartic coupling and a possible Higgs non-minimal coupling to gravity. The interplay of these contributions in the early Universe determines the scalaron's initial conditions and evolution. For specific values of the Higgs non-minimal coupling (\xi) and scalaron mass (m), the leading-order trilinear term vanishes, and the relic density is set by the misalignment mechanism, yielding (2.7,\text{meV} < m < 0.7,\text{MeV}), where the lower bound comes from torsion-balance fifth-force constraints and the upper bound from INTEGRAL/SPI gamma-ray limits. If the trilinear interaction is non-zero and dominated by the Higgs quartic coupling, the correct relic density is achieved for (m = 3.6) meV, while Higgs non-minimal coupling dominance allows (10\text{–}120) meV. We also obtain an upper bound ( |\xi m| < 2.35 \times 10^{16},\text{GeV} ) from LHC Higgs mass measurements. 
 
