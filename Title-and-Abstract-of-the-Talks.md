@@ -45,3 +45,22 @@ In the second part of the talk, I will present results from a coordinated multi-
 
 Together, these results highlight the importance of combining time-domain and spectral diagnostics and numerical modelling to constrain the structure and energetics of the disc–corona system in AGN.
 
+
+### Title: Scalaron dark matter dynamics: effects of Higgs non-minimal coupling to gravity 
+### Speaker: Condensate dark matter dynamics in neutron star 
+#### Abstract: 
+In (R^2)-gravity, a scalar degree of freedom—the scalaron—emerges and couples to Standard Model (SM) fields via Planck-suppressed interactions, making it a viable dark matter (DM) candidate consistent with the absence of non-gravitational detection signals. Its realization as cold DM relies on an induced trilinear interaction with the SM Higgs, arising from the Higgs quartic coupling and a possible Higgs non-minimal coupling to gravity. The interplay of these contributions in the early Universe determines the scalaron's initial conditions and evolution. For specific values of the Higgs non-minimal coupling (\xi) and scalaron mass (m), the leading-order trilinear term vanishes, and the relic density is set by the misalignment mechanism, yielding (2.7,\text{meV} < m < 0.7,\text{MeV}), where the lower bound comes from torsion-balance fifth-force constraints and the upper bound from INTEGRAL/SPI gamma-ray limits. If the trilinear interaction is non-zero and dominated by the Higgs quartic coupling, the correct relic density is achieved for (m = 3.6) meV, while Higgs non-minimal coupling dominance allows (10\text{–}120) meV. We also obtain an upper bound ( |\xi m| < 2.35 \times 10^{16},\text{GeV} ) from LHC Higgs mass measurements. 
+
+
+### Title: Condensate dark matter dynamics in neutron star 
+### Speaker: Deep Ghosh 
+#### Abstract: 
+Neutron stars (NS) can capture dark matter (DM) particles via DM-neutron interaction. If DM annihilates to particles that remain confined within the NS, it can heat up the NS more than the standard cooling paradigm. We show that for a bosonic DM, DM particles can go through a condensation after the thermalization inside the NS. Subsequently, the dark core decreases, thereby the annihilation rate inside the NS increases by several orders of magnitude. Consequently, the NS is expected to glow `brighter' with small DM annihilation cross-section, which can be probed by the JWST. Due to this enhanced annihilation, freeze-in DM models with typically small annihilation cross-section can be probed with the observation of the NS surface temperature.
+
+
+### Title: Thermalization of secluded dark matter from  first principles and its cosmological implications 
+### Speaker: Ahmadullah Khan 
+#### Abstract: 
+ In this talk, I will discuss the thermodynamic evolution of a completely secluded dark matter (DM) sector produced from the two-body decay of the inflaton condensate during reheating. The resulting DM particles possess a highly non-thermal momentum distribution, peaking near half of the inflaton mass. By solving the Boltzmann equation from first principles, including $2 \rightarrow 2$ self-scattering, we track the evolution of the momentum distribution and identify conditions under which the dark sector thermalizes. When thermalization occurs, the resulting DM temperature and chemical potential can be determined and we compare them with the commonly assumed instantaneous-thermalization scenario. In particular, the DM temperature becomes higher by at most $\mathcal{O}(10^2)$ than expected in case of instantaneous thermalization, for a MeV DM with dimensionless self-interaction strength of $\mathcal{O}(10^{-7})$. Given this \textit{warmer} dark sector, I will discuss the constraints coming from BBN and CMB on the mass of thermal DM.
+
+
