@@ -8,4 +8,4 @@
 ### Event schedule (incomplete, being updated): 
 ![Schedule](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/blob/main/SINP-neighbourhood-meeting_event-schedule_v1.jpg)
 
-## **** Talk details of title and abstract will be added soon. **** 
+## **** [Title and Abstract of the talks can be found here:](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/wiki/Title-and-Abstract-of-the-Talks) **** 
