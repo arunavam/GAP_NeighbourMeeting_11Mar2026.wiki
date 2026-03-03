@@ -20,3 +20,28 @@ The Halo Occupation Distribution (HOD) framework has become a central tool for i
 Our results reveal pronounced redshift evolution in quasar HODs, with stronger luminosity dependence at higher redshifts. We also identify a characteristic halo mass scale (~10¹³ M⊙) above which the central quasar occupation declines, representing a notable departure from commonly adopted theoretical models. While IllustrisTNG and SIMBA produce differing AGN populations overall, we find that the overall shape of the AGN HOD remains broadly similar across simulations. Additionally, an analysis of distinct SIMBA feedback modes indicates that jet-mode feedback plays a key role in suppressing central AGN activity.
 
 These results carry important implications for AGN clustering analyses and for interpreting stacked quasar observations in forthcoming large-scale surveys. By explicitly accounting for redshift evolution, this work strengthens the theoretical framework for modeling quasar clustering and the co-evolution of quasars and dark matter halos.
+
+
+### Title: Measuring Neutron Star Tidal Deformability from Gravitational Wave Signals 
+### Speaker: Rajesh K. Nayak 
+#### Abstract: 
+Tidal deformability is a key parameter that constrains the equation of state of neutron stars. It can be measured directly from gravitational wave signals produced during binary neutron star mergers. Here, we use the Particle Swarm Optimisation method to estimate the effective tidal deformability. We show that focusing on the late inspiral phase improves point estimates. However, the precision is still limited by the current detector noise.
+
+
+### Title: Impact of neglecting center-of-mass acceleration in parameter estimation of black hole mergers 
+### Speaker: Suvikranth Gera 
+#### Abstract: 
+ A tertiary body near a coalescing binary can imprint its influence on the gravitational waves (GWs) emitted by that binary in the form of center-of-mass (CoM) acceleration. An example of such a scenario is a binary black hole (BBH) merging near a supermassive black hole. However, given the limited low-frequency sensitivity of GW detectors, these effects remain undetected. However, next-generation (3G) detectors such as Cosmic Explorer (CE) and Einstein Telescope (ET), with improved sensitivity at lower frequencies, are expected to be capable of capturing such signatures. In this talk, I will focus on the implications of neglecting such effects for parameter inference in binaries in these detectors.
+
+
+### Title: Probing the Accretion Disc–Corona Connection in AGN through Multi-Wavelength Observations and Numerical Modelling 
+### Speaker: Arijit Sar 
+#### Abstract: 
+Understanding the physical coupling between the optical-UV emitting accretion disc and the X-ray–emitting corona in active galactic nuclei (AGN) remains one of the central challenges in high-energy astrophysics. Multi-wavelength reverberation mapping provides a powerful diagnostic of this connection by tracing the causal interplay between emission regions across optical, UV, and X-ray bands.
+
+In the first part of this talk, I will present a physically motivated UV-X–ray emission variability model that incorporates inward-propagating accretion rate fluctuations in the disc together with a lamppost-geometry corona. The model self-consistently combines intrinsic disc variability and X-ray reprocessing, allowing us to explore how changes in coronal geometry influence inter-band time lags. I will show that changes in coronal height can naturally reverse the direction of UV/X-ray time lags, reproducing the puzzling lag behavior observed in NGC 7469. These results demonstrate that lag direction is not solely determined by simple reprocessing, but can emerge from the competition between propagation timescales and light-travel delays.
+
+In the second part of the talk, I will present results from a coordinated multi-wavelength monitoring campaign, by Swift and AstroSat, of the narrow-line Seyfert 1 galaxy Mrk 1044. We detect significant correlated variability across all bands and measure a Optical-UV lag relative to the X-rays consistent with thermal reprocessing in the accretion disc. Broadband spectral modeling reveals that Mrk 1044 is accreting at a super-Eddington rate. Remarkably, despite this high accretion rate, the inferred disc structure remains broadly consistent with a standard geometrically thin, optically thick disc.
+
+Together, these results highlight the importance of combining time-domain and spectral diagnostics and numerical modelling to constrain the structure and energetics of the disc–corona system in AGN.
+
