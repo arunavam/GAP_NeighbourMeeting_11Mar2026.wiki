@@ -1,5 +1,7 @@
 # Title and Abstract of the Talks
 
+## Session 1 
+
 ### Title: Active Galactic Nuclei and Large Scale Structures in the Universe: The Co-Evolution Paradigm 
 ### Speaker: Suchetana Chatterjee 
 #### Abstract: 
@@ -21,6 +23,7 @@ Our results reveal pronounced redshift evolution in quasar HODs, with stronger l
 
 These results carry important implications for AGN clustering analyses and for interpreting stacked quasar observations in forthcoming large-scale surveys. By explicitly accounting for redshift evolution, this work strengthens the theoretical framework for modeling quasar clustering and the co-evolution of quasars and dark matter halos.
 
+## Session 2 
 
 ### Title: Measuring Neutron Star Tidal Deformability from Gravitational Wave Signals 
 ### Speaker: Rajesh K. Nayak 
@@ -45,6 +48,7 @@ In the second part of the talk, I will present results from a coordinated multi-
 
 Together, these results highlight the importance of combining time-domain and spectral diagnostics and numerical modelling to constrain the structure and energetics of the disc–corona system in AGN.
 
+## Session 3 
 
 ### Title: Scalaron dark matter dynamics: effects of Higgs non-minimal coupling to gravity 
 ### Speaker: Koushik Dutta 
@@ -63,6 +67,7 @@ Neutron stars (NS) can capture dark matter (DM) particles via DM-neutron interac
 #### Abstract: 
  In this talk, I will discuss the thermodynamic evolution of a completely secluded dark matter (DM) sector produced from the two-body decay of the inflaton condensate during reheating. The resulting DM particles possess a highly non-thermal momentum distribution, peaking near half of the inflaton mass. By solving the Boltzmann equation from first principles, including $2 \rightarrow 2$ self-scattering, we track the evolution of the momentum distribution and identify conditions under which the dark sector thermalizes. When thermalization occurs, the resulting DM temperature and chemical potential can be determined and we compare them with the commonly assumed instantaneous-thermalization scenario. In particular, the DM temperature becomes higher by at most $\mathcal{O}(10^2)$ than expected in case of instantaneous thermalization, for a MeV DM with dimensionless self-interaction strength of $\mathcal{O}(10^{-7})$. Given this \textit{warmer} dark sector, I will discuss the constraints coming from BBN and CMB on the mass of thermal DM.
 
+## Session 4 
 
 ### Title: Finite temperature corrections to the matrix elements of relativistic dark matter scattering processes at NLO 
 ### Speaker: Satyanarayan Mukhopadhyay 
@@ -80,3 +85,5 @@ Dark Matter (DM), predominantly assumed to be thermally produced in the early Un
 ### Speaker: Susmita Das 
 #### Abstract: 
 The Indian Dark matter search Experiment (InDEx) has been initiated at Jaduguda Underground Science Laboratory (JUSL) to explore the low mass region of dark matter. The detectors used by InDEx are superheated droplet detectors with active liquid C2H2F4. The run1 of InDEx was with 2.47 kg-days of exposure at a threshold of 5.87 keV. In run-2, the exposure was increased to 7.2 kg-days by increasing both the active liquid mass and the duration of the experimental run. At the 1.95 keV thresholds of run-2, the detector is only sensitive to the neutron  background and remains unaffected by the gamma background. The analysis of the experimental outcomes consists of parameter-based event selection, followed by a statistical analysis of the WIMP-nucleon cross-section. The results of run-2 set constraints on spinindependent cross section at ~ 10-40 cm2 (90% C.L.) for 20.4 GeV/c2 WIMP mass. The most sensitive WIMP mass shifts towards the lower region with improved sensitivity over the run1.
+
+## Session for Panel Discussion 
