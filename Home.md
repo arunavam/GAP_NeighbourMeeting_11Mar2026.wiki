@@ -6,6 +6,9 @@
 
 
 ## !!! Registration starts at 9:30 AM on the meeting day at the Reception of SINP Auditorium !!! 
+### [How to reach SINP](https://www.saha.ac.in/web/contact-us/how-to-reach) 
+### [SINP website](https://www.saha.ac.in/web/) 
+
 
 ## Programme Schedule of the Meeting: 
 ![Schedule](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/blob/main/SINP-neighbourhood-meeting_event-schedule_v3.png)
