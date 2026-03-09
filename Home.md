@@ -5,6 +5,8 @@
 ![Flyer](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/blob/main/Flyer_NeighbourhoodMeeting_11March2026.png)
 
 
+## !!! Registration starts at 9:30 AM on the meeting day at the Reception of SINP Auditorium !!! 
+
 ## Programme Schedule of the Meeting: 
 ![Schedule](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/blob/main/SINP-neighbourhood-meeting_event-schedule_v3.png)
 
