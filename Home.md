@@ -15,3 +15,11 @@
 
 
 ## **** [Title and Abstract of the talks can be found here:](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/wiki/Title-and-Abstract-of-the-Talks) **** 
+
+## Suggestive themes for panel discussion: 
+1. Scopes and implications of multi-messenger astronomy: EM, GW, neutrinos & cosmic rays 
+2. GW detections from different sources: role of multi-banding 
+3. Inflation models and their GW signature 
+4. New avenues to probe dark matter using astrophysical objects 
+
+(You are welcome to add/contribute more.) 
