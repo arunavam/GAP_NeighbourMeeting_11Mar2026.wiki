@@ -11,7 +11,7 @@
 
 
 ## Programme Schedule of the Meeting: 
-![Schedule](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/blob/main/SINP-neighbourhood-meeting_event-schedule_v3.png)
+![Schedule](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/blob/main/SINP-neighbourhood-meeting_event-schedule_after-event.jpg)
 
 
 ## **** [Title and Abstract of the talks can be found here.](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/wiki/Title-and-Abstract-of-the-Talks) **** 
