@@ -29,3 +29,9 @@
 ![Photo1](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/blob/main/Neighbourhood-meeting-at-SINP_2026-03-11_conference-photo2.jpeg)
 
 #### Some of the participants are missing during this photo session. 
+
+## Meeting organizers: 
+
+* [Anirban Das](https://www.saha.ac.in/web/theory-personal-page?mid=1236&tab=tab2)
+* [Shilpa Kastha](https://www.saha.ac.in/web/theory-personal-page?mid=1233&tab=tab1)
+* [Arunava Mukherjee](https://www.saha.ac.in/web/theory-personal-page?mid=1088&tab=tab2)
