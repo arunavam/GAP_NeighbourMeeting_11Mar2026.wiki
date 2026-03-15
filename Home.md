@@ -1,4 +1,5 @@
-# Welcome to the Neighbourhood Meeting: ***"Chaos in The Cosmos"*** to be held on 11 Mar 2026 at the Auditorium Complex of Saha Institute of Nuclear Physics (SINP), Kolkata! 
+# Welcome to the Neighbourhood Meeting: ***Chaos in The Cosmos*** 
+## On 11 Mar 2026 at the Auditorium Complex of Saha Institute of Nuclear Physics (SINP), Kolkata! 
 
 ### A single-day neighbourhood meeting in Astrophysics, Cosmology, Particle Physics, Astroparticle Physics and Gravitational Waves on 11 March 2026 at SINP, Kolkata. 
 
