@@ -23,3 +23,9 @@
 4. New avenues to probe dark matter using astrophysical objects 
 
 (You are welcome to add/contribute more.) 
+
+## Photos of the participants during this meeting: 
+![Photo1](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/blob/main/Neighbourhood-meeting-at-SINP_2026-03-11_conference-photo1.jpeg)
+![Photo1](https://github.com/arunavam/GAP_NeighbourMeeting_11Mar2026/blob/main/Neighbourhood-meeting-at-SINP_2026-03-11_conference-photo2.jpeg)
+
+#### Some of the participants are missing during this photo session. 
