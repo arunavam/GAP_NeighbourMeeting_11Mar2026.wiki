@@ -36,3 +36,7 @@
 * [Anirban Das](https://www.saha.ac.in/web/theory-personal-page?mid=1236&tab=tab2)
 * [Shilpa Kastha](https://www.saha.ac.in/web/theory-personal-page?mid=1233&tab=tab1)
 * [Arunava Mukherjee](https://www.saha.ac.in/web/theory-personal-page?mid=1088&tab=tab2)
+
+### Local volunteers: 
+
+Misba Afrin, Soummyadip Basak, Tanoy Sarkar, Md Emanuel Hoque, Shreya Chowdhury, Saheb Das 
